@@ -73,6 +73,16 @@ three companies with project pages read role and period from `projects.ts`.
 - AI automations (daily round-up, meeting slides, Jira weekly reporting) are a small mention in
   the Canva summary, not a case study: their impact was never measured (Dulini's call, 2026-11-08).
 
+## Side projects
+
+Projects section on the home page, after Builder. Copy, links and tags live in `src/content/sideProjects.ts`;
+screenshots in `src/content/images/side-projects/`. Drafted 2026-11-16 from each repo's README, docs and
+package.json, and screenshots of the live sites taken the same day.
+
+- **Plant Defect Triage** — github.com/DuliniMendis/plant-defect-triage (public). Eval facts from `docs/evals.md`.
+- **CareMatch** — repo is private, so the card shows the live demo only. Add `repo` if it goes public.
+- **Country** (map-demo) — github.com/DuliniMendis/map-demo (public).
+
 ## Tone
 
 Confident, plain, specific. Short sentences. Outcomes over adjectives. First person.
