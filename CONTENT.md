@@ -81,7 +81,12 @@ package.json, and screenshots of the live sites taken the same day.
 
 - **Plant Defect Triage** — github.com/DuliniMendis/plant-defect-triage (public). Eval facts from `docs/evals.md`.
 - **CareMatch** — repo is private, so the card shows the live demo only. Add `repo` if it goes public.
-- **Country** (map-demo) — github.com/DuliniMendis/map-demo (public).
+- **Palimpsest** (map-demo) — github.com/DuliniMendis/map-demo (public). The name and the journal views
+  (Reader, Interactive, OCR) are uncommitted work in the local repo as of 2026-11-16; the live site is still titled
+  "Country", so the card describes the map only. Update the copy and screenshot once that ships.
+- **Playdate** (~/Documents/livinu) — github.com/DuliniMendis/playdate-game (private), live at livinu-game.vercel.app.
+  The game's default cast uses a real child's name, so the screenshot uses `profiles/example-family.json` and the
+  copy names no one.
 
 ## Tone
 

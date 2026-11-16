@@ -2,8 +2,9 @@
 // package.json on GitHub (read 2026-11-16). Screenshots were taken from the live sites the same day.
 import type { StaticImageData } from "next/image";
 import carematch from "./images/side-projects/carematch.jpg";
-import countryMap from "./images/side-projects/country-map.jpg";
+import palimpsest from "./images/side-projects/palimpsest.jpg";
 import plantDefectTriage from "./images/side-projects/plant-defect-triage.jpg";
+import playdate from "./images/side-projects/playdate.jpg";
 
 export type SideProject = {
   slug: string;
@@ -86,16 +87,16 @@ export const sideProjects: SideProject[] = [
     note: "Demo with five mock families. No real introductions are sent.",
   },
   {
-    slug: "country-map",
-    title: "Country",
+    slug: "palimpsest",
+    title: "Palimpsest",
     tagline: "First Nations of Australia, on a 3D map.",
     description: [
       "A 3D terrain map of Australia with the approximate locations of 455 Aboriginal and Torres Strait Islander nations and language groups. Pick one and the camera flies to that Country, then shows the nearest town and landmark so the names sit next to places you already know.",
       "A data pipeline joins AUSTLANG with ABS, Wikidata and OpenStreetMap. I planned the build as ten workstreams with shared contracts so they could run in parallel, and CI checks types, tests, bundle size and Lighthouse scores on every pull request.",
     ],
     image: {
-      src: countryMap,
-      alt: "The Country map tilted in 3D over South Australia, with an info card for the Kaurna people: a pencil illustration, today's nearest town and river, and other spellings of the name.",
+      src: palimpsest,
+      alt: "The Palimpsest map tilted in 3D over South Australia, with an info card for the Kaurna people: a pencil illustration, today's nearest town and river, and other spellings of the name.",
     },
     demo: "https://map-demo-orpin.vercel.app",
     repo: "https://github.com/DuliniMendis/map-demo",
@@ -115,5 +116,33 @@ export const sideProjects: SideProject[] = [
       "Playwright",
     ],
     note: "Locations are approximate points from AUSTLANG (AIATSIS), not boundaries.",
+  },
+  {
+    slug: "playdate",
+    title: "Playdate",
+    tagline: "A whole playdate's worth of games, with no way to lose.",
+    description: [
+      "Three friends spend a playdate in the backyard, out the back gate and around the house. There are 20 mini games, from trampoline flips and darts to potion making, piano and bath time, each with a fun list of challenges to tick off.",
+      "A set-up screen lets grown-ups choose the friends, their names, the house colours and which games are on. It's plain JavaScript drawn on a canvas, and the same game runs in the browser, as an installable offline web app and as an Android tablet app.",
+    ],
+    image: {
+      src: playdate,
+      alt: "Playdate's backyard: two friends bounce on a trampoline while a third waits by the roses, with a cat, a dog, fruit trees and a front yard fun list of challenges.",
+    },
+    demo: "https://livinu-game.vercel.app",
+    tags: [
+      "JavaScript",
+      "HTML Canvas",
+      "Game development",
+      "Web Audio",
+      "PWA",
+      "Offline-first",
+      "Service worker",
+      "Capacitor",
+      "Android",
+      "Touch controls",
+      "Design for kids",
+    ],
+    note: "Best on a computer or tablet in landscape. Arrow keys and space, or tap.",
   },
 ];
