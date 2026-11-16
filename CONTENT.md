@@ -83,9 +83,11 @@ package.json, and screenshots of the live sites taken the same day.
 - **CareMatch** — taken off the section on 2026-11-16 until it's more polished (Dulini's call). The card's copy,
   tags and screenshot are in commit `744a22b` (`src/content/sideProjects.ts`, `images/side-projects/carematch.jpg`);
   restore both to bring it back. Repo is private, so it shows the live demo only.
-- **Palimpsest** (map-demo) — github.com/DuliniMendis/map-demo (public). The name and the journal views
-  (Reader, Interactive, OCR) are uncommitted work in the local repo as of 2026-11-16; the live site is still titled
-  "Country", so the card describes the map only. Update the copy and screenshot once that ships.
+- **Palimpsest** (map-demo) — github.com/DuliniMendis/map-demo (public). Card focuses on the Protectorate journals
+  (Dulini's call, 2026-11-16): facts from `docs/workstreams/WS10-journal-diary.md` and `src/journal/`, screenshot
+  of the Interactive view (4 Jan 1839 entry) taken from the local dev server. That work is uncommitted as of
+  2026-11-16 and the live site is still titled "Country", so the card's note says the journal views are in progress.
+  Drop the note once they ship.
 - **Playdate** (~/Documents/livinu) — github.com/DuliniMendis/playdate-game (private), live at livinu-game.vercel.app.
   The game's default cast uses a real child's name, so the screenshot uses `profiles/example-family.json` and the
   copy names no one.
