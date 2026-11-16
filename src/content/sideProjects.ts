@@ -1,7 +1,6 @@
 // Side projects shown in the Projects section on the home page. Facts come from each repo's README, docs and
 // package.json on GitHub (read 2026-11-16). Screenshots were taken from the live sites the same day.
 import type { StaticImageData } from "next/image";
-import carematch from "./images/side-projects/carematch.jpg";
 import palimpsest from "./images/side-projects/palimpsest.jpg";
 import plantDefectTriage from "./images/side-projects/plant-defect-triage.jpg";
 import playdate from "./images/side-projects/playdate.jpg";
@@ -55,36 +54,6 @@ export const sideProjects: SideProject[] = [
       "Playwright",
     ],
     note: "Concept demo. All machine data is fictional.",
-  },
-  {
-    slug: "carematch",
-    title: "CareMatch",
-    tagline: "Childcare, matched by conversation.",
-    description: [
-      "Families chat with an agent to find babysitters, nannies and au pairs. It remembers each family between visits, notices what has changed (a baby who is no longer a newborn, a plan that has ended) and explains why each carer fits.",
-      "The agent runs on six tools bound to the current family. Hard limits like budget are never quietly relaxed, and requesting an introduction needs the family's approval. Ten gate evals test it against the real model.",
-    ],
-    image: {
-      src: carematch,
-      alt: "A CareMatch chat: the family confirms their details, the agent saves them to the profile and shows three babysitter cards with rates, distance, checks and gaps, then explains its picks.",
-    },
-    demo: "https://carematch-six.vercel.app",
-    tags: [
-      "AI agents",
-      "AI SDK 7",
-      "Tool calling",
-      "Agent memory",
-      "Human in the loop",
-      "Claude",
-      "Vercel AI Gateway",
-      "LLM evals",
-      "Next.js 16",
-      "TypeScript",
-      "Postgres",
-      "Drizzle ORM",
-      "Vitest",
-    ],
-    note: "Demo with five mock families. No real introductions are sent.",
   },
   {
     slug: "palimpsest",

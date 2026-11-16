@@ -80,7 +80,9 @@ screenshots in `src/content/images/side-projects/`. Drafted 2026-11-16 from each
 package.json, and screenshots of the live sites taken the same day.
 
 - **Plant Defect Triage** — github.com/DuliniMendis/plant-defect-triage (public). Eval facts from `docs/evals.md`.
-- **CareMatch** — repo is private, so the card shows the live demo only. Add `repo` if it goes public.
+- **CareMatch** — taken off the section on 2026-11-16 until it's more polished (Dulini's call). The card's copy,
+  tags and screenshot are in commit `744a22b` (`src/content/sideProjects.ts`, `images/side-projects/carematch.jpg`);
+  restore both to bring it back. Repo is private, so it shows the live demo only.
 - **Palimpsest** (map-demo) — github.com/DuliniMendis/map-demo (public). The name and the journal views
   (Reader, Interactive, OCR) are uncommitted work in the local repo as of 2026-11-16; the live site is still titled
   "Country", so the card describes the map only. Update the copy and screenshot once that ships.
