@@ -91,6 +91,10 @@ package.json, and screenshots of the live sites taken the same day.
 - **Playdate** (~/Documents/livinu) — github.com/DuliniMendis/playdate-game (private), live at livinu-game.vercel.app.
   The game's default cast uses a real child's name, so the screenshot uses `profiles/example-family.json` and the
   copy names no one.
+- **Join the Trip** (~/Documents/Join-the-trip) — github.com/DuliniMendis/trip-planner (private), live at
+  trip-planner-phi-orpin.vercel.app. Added 2026-12-07 from the README and `src/lib/assistant.ts`. Trip creation is
+  limited to `CREATOR_EMAILS`, so visitors only see sign-in; the card's note says so. The real trips hold friends'
+  details, so the screenshot is a made-up Japan trip (fictional names) seeded into a throwaway local database.
 
 ## Tone
 

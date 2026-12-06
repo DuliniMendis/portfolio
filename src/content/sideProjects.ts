@@ -1,6 +1,7 @@
 // Side projects shown in the Projects section on the home page. Facts come from each repo's README, docs and
 // package.json on GitHub (read 2026-11-16). Screenshots were taken from the live sites the same day.
 import type { StaticImageData } from "next/image";
+import joinTheTrip from "./images/side-projects/join-the-trip.jpg";
 import palimpsest from "./images/side-projects/palimpsest.jpg";
 import plantDefectTriage from "./images/side-projects/plant-defect-triage.jpg";
 import playdate from "./images/side-projects/playdate.jpg";
@@ -109,5 +110,35 @@ export const sideProjects: SideProject[] = [
       "Design for kids",
     ],
     note: "Best on a computer or tablet in landscape. Arrow keys and space, or tap.",
+  },
+  {
+    slug: "join-the-trip",
+    title: "Join the Trip",
+    tagline: "A group chat for planning a trip, with an AI that keeps the records.",
+    description: [
+      "Friends plan a trip together in a shared chat with Mirth, an AI travel assistant. Mirth reads every message and keeps the trip's records: what the group agreed, a day-by-day plan everyone can subscribe to in their own calendar, each traveller's needs and kids' ages, and shared costs with a settle-up summary.",
+      "Mirth stays quiet unless someone names it, asks something it can answer, or a new idea clashes with the plan, the budget, the weather or someone's needs. Then it says so in a sentence or two and offers an alternative. Its tools check live weather or past seasons, search the web for current details and build flight and stay search links. A short pause after each message lets it handle a burst of chat in one go.",
+    ],
+    image: {
+      src: joinTheTrip,
+      alt: "Join the Trip on three phones for a made-up family trip to Japan: the group chat, where Mirth points out that a late ghost walk in Kyoto means a late train back to Osaka with the kids; the day-by-day plan; and the money tab with who owes what.",
+    },
+    demo: "https://trip-planner-phi-orpin.vercel.app",
+    tags: [
+      "Next.js 16",
+      "TypeScript",
+      "AI SDK",
+      "Vercel AI Gateway",
+      "Claude",
+      "AI agents",
+      "Tool calling",
+      "Web search",
+      "Neon Postgres",
+      "Drizzle ORM",
+      "Better Auth",
+      "iCalendar feeds",
+      "Mobile-first",
+    ],
+    note: "Invite only: I start each trip and friends join with a link, so the live site opens on sign-in. The screenshot shows a made-up trip.",
   },
 ];
