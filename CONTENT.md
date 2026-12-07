@@ -84,13 +84,12 @@ package.json, and screenshots of the live sites taken the same day.
   tags and screenshot are in commit `744a22b` (`src/content/sideProjects.ts`, `images/side-projects/carematch.jpg`);
   restore both to bring it back. Repo is private, so it shows the live demo only.
 - **Palimpsest** (map-demo) — github.com/DuliniMendis/map-demo (public). Card focuses on the Protectorate journals
-  (Dulini's call, 2026-11-16): facts from `docs/workstreams/WS10-journal-diary.md` and `src/journal/`, screenshot
-  of the Interactive view (4 Jan 1839 entry) taken from the local dev server. That work is uncommitted as of
-  2026-11-16 and the live site is still titled "Country", so the card's note says the journal views are in progress.
-  Drop the note once they ship.
+  (Dulini's call, 2026-11-16): facts from `docs/workstreams/WS10-journal-diary.md` and `src/journal/`. The journal
+  views shipped to the live site in its light-theme redesign, so the "still in progress" note came off on 2026-12-07.
+  Screenshot of the live Interactive view (William Thomas, 4 Jan 1839 entry, 3D map) taken 2026-12-07.
 - **Playdate** (~/Documents/livinu) — github.com/DuliniMendis/playdate-game (private), live at livinu-game.vercel.app.
   The game's default cast uses a real child's name, so the screenshot uses `profiles/example-family.json` and the
-  copy names no one.
+  copy names no one. Screenshot of the live site retaken 2026-12-07 after the hand-drawn art update.
 - **Join the Trip** (~/Documents/Join-the-trip) — github.com/DuliniMendis/trip-planner (private), live at
   jointhetrip.vercel.app (the old trip-planner-phi-orpin address redirects there). Facts from GitHub main at
   `daf7eb5` (2026-12-07): the local folder was 29 commits behind, so read GitHub, not the folder. Anyone can sign up;

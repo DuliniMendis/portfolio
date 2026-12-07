@@ -82,7 +82,6 @@ export const sideProjects: SideProject[] = [
       "Text to speech",
       "Vercel AI Gateway",
     ],
-    note: "The journal views are still in progress. The live demo shows the 3D map of 455 nations and language groups for now.",
   },
   {
     slug: "playdate",
@@ -94,7 +93,7 @@ export const sideProjects: SideProject[] = [
     ],
     image: {
       src: playdate,
-      alt: "Playdate's backyard: two friends bounce on a trampoline while a third waits by the roses, with a cat, a dog, fruit trees and a front yard fun list of challenges.",
+      alt: "Playdate's backyard in its hand-drawn style: two friends bounce on a trampoline between two fruit trees, with a cat, a dog, a rose bush and the lawn fun list of challenges.",
     },
     demo: "https://livinu-game.vercel.app",
     tags: [
