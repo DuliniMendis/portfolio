@@ -92,9 +92,11 @@ package.json, and screenshots of the live sites taken the same day.
   The game's default cast uses a real child's name, so the screenshot uses `profiles/example-family.json` and the
   copy names no one.
 - **Join the Trip** (~/Documents/Join-the-trip) — github.com/DuliniMendis/trip-planner (private), live at
-  trip-planner-phi-orpin.vercel.app. Added 2026-12-07 from the README and `src/lib/assistant.ts`. Trip creation is
-  limited to `CREATOR_EMAILS`, so visitors only see sign-in; the card's note says so. The real trips hold friends'
-  details, so the screenshot is a made-up Japan trip (fictional names) seeded into a throwaway local database.
+  jointhetrip.vercel.app (the old trip-planner-phi-orpin address redirects there). Facts from GitHub main at
+  `daf7eb5` (2026-12-07): the local folder was 29 commits behind, so read GitHub, not the folder. Anyone can sign up;
+  starting a trip needs an access code or the owner's approval. The real trips hold friends' details, so the
+  screenshot is a made-up Japan trip (fictional names) seeded into a throwaway local database, desktop layout with
+  the Money panel open.
 - **Holiday Lights Tour** (~/Documents/neighbourhood-holiday-tour, code only on GitHub) —
   github.com/DuliniMendis/neighbourhood-holiday-tour (private), live at followthelights.vercel.app. Added 2026-12-07
   from the README, `src/lib/route.ts` and `src/lib/communityMap.ts`, while the app is still being built; the note
