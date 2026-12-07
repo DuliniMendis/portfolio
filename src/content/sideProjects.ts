@@ -116,8 +116,8 @@ export const sideProjects: SideProject[] = [
     title: "Join the Trip",
     tagline: "A group chat for planning a trip, with an AI that keeps the records.",
     description: [
-      "Friends plan a trip together in a shared chat with Mirth, an AI travel assistant. Mirth reads every message and keeps the records: what the group agreed and what's still an idea, a shared calendar that syncs to everyone's own, who's bringing what, each traveller's needs and kids' ages, and shared costs shown in each person's home currency. Weather and local tips sit beside the chat.",
-      "Mirth stays quiet unless someone names it, asks something it can answer, or a new idea clashes with the plan, the budget, the weather or someone's needs. Then it says so in a sentence or two and offers a fix. It has 17 tools, from weather and web search to flight and stay links, and it keeps its own notes and searches the full chat history, so it doesn't forget older messages. It runs on a phone, on desktop or as an installable offline app, with PDF exports and daily backups.",
+      "Friends plan a trip in a group chat with Mirth, an AI travel assistant. Mirth reads every message and keeps the records: what the group agreed, a shared calendar, who's bringing what, each traveller's needs, and costs in each person's home currency.",
+      "Mirth stays quiet until someone names it or a new idea clashes with the plan, the budget, the weather or someone's needs. Its 17 tools range from weather and web search to flight and stay links, and it keeps its own notes, so older messages aren't forgotten. It runs on phone and desktop, or as an installable offline app.",
     ],
     image: {
       src: joinTheTrip,
@@ -146,8 +146,8 @@ export const sideProjects: SideProject[] = [
     title: "Holiday Lights Tour",
     tagline: "Neighbours map the best-lit houses. The app plans the drive.",
     description: [
-      "Neighbours pin decorated houses for Christmas or Halloween, rate them and post live wait times and traffic notes. Pick a starting point and how many stops, and the app plans a driving route through the top-rated displays, then hands it to Google Maps to drive.",
-      "Street addresses never appear, only pins, and photos are resized on the phone, which strips their GPS data. There are no logins: whoever adds a pin gets a private edit token on their phone, and a pin reported by three phones hides itself. The first map pulls in its stops every hour from a local community Google My Map. Route order comes from real driving times, tidied with a 2-opt pass, and falls back to straight-line estimates if the routing server is down.",
+      "Neighbours pin decorated houses for Christmas or Halloween, rate them and post live wait times. Pick a starting point and how many stops, and the app plans a driving route through the top-rated displays.",
+      "Street addresses never appear, only pins, and photos lose their GPS data on the phone. There are no logins: a pin reported by three phones hides itself. The first map syncs every hour from a local community Google My Map.",
     ],
     image: {
       src: holidayLightsTour,
