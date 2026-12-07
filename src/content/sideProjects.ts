@@ -1,6 +1,7 @@
 // Side projects shown in the Projects section on the home page. Facts come from each repo's README, docs and
 // package.json on GitHub (read 2026-11-16). Screenshots were taken from the live sites the same day.
 import type { StaticImageData } from "next/image";
+import holidayLightsTour from "./images/side-projects/holiday-lights-tour.jpg";
 import joinTheTrip from "./images/side-projects/join-the-trip.jpg";
 import palimpsest from "./images/side-projects/palimpsest.jpg";
 import plantDefectTriage from "./images/side-projects/plant-defect-triage.jpg";
@@ -140,5 +141,34 @@ export const sideProjects: SideProject[] = [
       "Mobile-first",
     ],
     note: "Invite only: I start each trip and friends join with a link, so the live site opens on sign-in. The screenshot shows a made-up trip.",
+  },
+  {
+    slug: "holiday-lights-tour",
+    title: "Holiday Lights Tour",
+    tagline: "Neighbours map the best-lit houses. The app plans the drive.",
+    description: [
+      "Neighbours pin decorated houses for Christmas or Halloween, rate them and post live wait times and traffic notes. Pick a starting point and how many stops, and the app plans a driving route through the top-rated displays, then hands it to Google Maps to drive.",
+      "Street addresses never appear, only pins, and photos are resized on the phone, which strips their GPS data. There are no logins: whoever adds a pin gets a private edit token on their phone, and a pin reported by three phones hides itself. The first map pulls in its stops every hour from a local community Google My Map. Route order comes from real driving times, tidied with a 2-opt pass, and falls back to straight-line estimates if the routing server is down.",
+    ],
+    image: {
+      src: holidayLightsTour,
+      alt: "Holiday Lights Tour on three phones: the home page with an illustrated street of decorated houses; a stop called St Helena court of lights with its rating, opening time and an Add to my tour button; and a planned eight-stop driving tour drawn on a map of Eltham, 34 minutes and 18.3 km.",
+    },
+    demo: "https://followthelights.vercel.app",
+    tags: [
+      "Next.js 16",
+      "TypeScript",
+      "React 19",
+      "Google Maps",
+      "Route optimisation",
+      "OSRM",
+      "Neon Postgres",
+      "Vercel Blob",
+      "Scheduled sync",
+      "Privacy by design",
+      "No-login",
+      "Mobile-first",
+    ],
+    note: "Work in progress for this year's lights. The first map covers Eltham and nearby suburbs in Melbourne.",
   },
 ];

@@ -95,6 +95,11 @@ package.json, and screenshots of the live sites taken the same day.
   trip-planner-phi-orpin.vercel.app. Added 2026-12-07 from the README and `src/lib/assistant.ts`. Trip creation is
   limited to `CREATOR_EMAILS`, so visitors only see sign-in; the card's note says so. The real trips hold friends'
   details, so the screenshot is a made-up Japan trip (fictional names) seeded into a throwaway local database.
+- **Holiday Lights Tour** (~/Documents/neighbourhood-holiday-tour, code only on GitHub) —
+  github.com/DuliniMendis/neighbourhood-holiday-tour (private), live at followthelights.vercel.app. Added 2026-12-07
+  from the README, `src/lib/route.ts` and `src/lib/communityMap.ts`, while the app is still being built; the note
+  says it's in progress. Screenshots are of the live site; the tour starts at Eltham Library so no home address
+  appears. Stops on the first map are imported from the public Eltham Christmas Lights community My Map.
 
 ## Tone
 
